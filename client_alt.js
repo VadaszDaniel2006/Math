@@ -21,6 +21,7 @@ fetch('http://localhost:3000/api/math', {
 })
     
     .then(response => {
+        //debugger;
         if(!response.ok) {
             throw new Error('Hiba történt a kérés feldolgozása során');
         }
